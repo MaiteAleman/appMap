@@ -1,20 +1,159 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
+<ion-header>
+
+<ion-toolbar>
+
+<ion-title>
+
+Mapa
+
+</ion-title>
+
+</ion-toolbar>
+
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+<div
+id="mapId"
+class="mapa">
+</div>
+
+<ion-grid>
+
+<ion-row>
+
+<ion-col>
+
+<ion-button
+expand="block"
+(click)="obtenerPunto()">
+
+<ion-button class="btn-localizar">
+  LOCALIZAR
+</ion-button>
+
+<ion-button class="btn-ruta">
+  DIBUJAR RUTA
+</ion-button>
+
+<ion-button class="btn-guardar">
+  GUARDAR RUTA
+</ion-button>
+
+<ion-button class="btn-borrar">
+  BORRAR TODO
+</ion-button>
+
+</ion-button>
+
+</ion-col>
+
+</ion-row>
+
+
+<ion-row>
+
+<ion-col>
+
+
+
+</ion-col>
+
+</ion-row>
+
+
+<ion-row>
+
+<ion-col>
+
+
+</ion-col>
+
+</ion-row>
+
+
+<ion-row>
+
+<ion-col>
+
+</ion-col>
+
+</ion-row>
+
+
+<ion-row>
+
+<ion-col>
+
+<h2>
+
+Puntos:
+{{contador}}
+
+</h2>
+
+</ion-col>
+
+</ion-row>
+
+
+<ion-row>
+
+<ion-col>
+
+<h2>
+
+Rutas Guardadas
+
+</h2>
+
+<ion-list>
+
+<ion-item
+*ngFor="let ruta of rutasGuardadas; let i=index">
+
+<ion-label>
+
+{{ruta.nombre}}
+
+</ion-label>
+
+
+<ion-button
+
+size="small"
+
+color="primary"
+
+(click)="verRuta(i)">
+
+Ver
+
+</ion-button>
+
+
+<ion-button
+
+size="small"
+
+color="danger"
+
+(click)="eliminarRuta(i)">
+
+Eliminar
+
+</ion-button>
+
+
+</ion-item>
+
+</ion-list>
+
+</ion-col>
+
+</ion-row>
+
+</ion-grid>
+
 </ion-content>

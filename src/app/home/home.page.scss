@@ -1,27 +1,93 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+/* Fondo general */
+ion-content{
+    --background: linear-gradient(180deg, #fff0f7, #f8e1ff);
+    padding: 10px;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+/* Mapa */
+.mapa{
+    height: 55vh;
+    width: 100%;
+    display: block;
+    border-radius: 28px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 5px solid #ffb6d9;
+    box-shadow: 0 10px 25px rgba(255, 182, 217, 0.5);
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+/* Inputs */
+ion-item{
+    margin-top: 12px;
+    border-radius: 20px;
+    --background: #ffffff;
+    border: 2px solid #f7c5e6;
+    box-shadow: 0 5px 12px rgba(221, 160, 221, 0.25);
 }
 
-#container a {
-  text-decoration: none;
+/* Texto */
+ion-input{
+    color: #8b4b73;
+    font-weight: 600;
+}
+
+/* TODOS LOS BOTONES */
+ion-button{
+    margin-top: 14px;
+    height: 52px;
+
+    --border-radius: 25px;
+
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    --box-shadow: 0 8px 18px rgba(255, 105, 180, 0.35);
+
+    transition: 0.3s ease-in-out;
+}
+
+/* BOTÓN LOCALIZAR */
+.btn-localizar{
+    --background: linear-gradient(90deg, #ff8cc6, #ffb6e6);
+    --color: white;
+}
+
+/* BOTÓN DIBUJAR */
+.btn-ruta{
+    --background: linear-gradient(90deg, #d291ff, #f3a6ff);
+    --color: white;
+}
+
+/* BOTÓN GUARDAR */
+.btn-guardar{
+    --background: linear-gradient(90deg, #ffb3d9, #ffcce8);
+    --color: #7a2f5b;
+}
+
+/* BOTÓN BORRAR */
+.btn-borrar{
+    --background: linear-gradient(90deg, #ff6fa5, #ff9ac2);
+    --color: white;
+}
+
+/* Hover */
+ion-button:hover{
+    transform: scale(1.02);
+}
+
+/* Toolbar */
+ion-toolbar{
+    --background: linear-gradient(90deg, #ffb6d9, #d8b4fe);
+    --color: white;
+}
+
+/* Título */
+ion-title{
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
